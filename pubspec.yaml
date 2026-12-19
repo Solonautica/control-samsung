@@ -1,0 +1,22 @@
+name: control_samsung
+description: "Control remoto por Wi-Fi para TV Samsung. Desarrollado by Edujgl (Tumba)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # Guarda la IP del TV, el token y la skin en el celular.
+  shared_preferences: ^2.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: '>=3.0.0 <7.0.0'
+
+flutter:
+  uses-material-design: true
